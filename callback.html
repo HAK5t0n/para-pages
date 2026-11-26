@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Para – Returning to app</title>
+<style>body{font:16px/1.5 -apple-system,system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;text-align:center}a{display:inline-block;margin-top:1rem;padding:.75rem 1.25rem;border-radius:.6rem;background:#1b4d3e;color:#fff;text-decoration:none}</style></head><body>
+<p>Returning to Para…</p>
+<a id="open" href="para://enablebanking/callback">Open Para</a>
+<script>
+  // Forward the bank's authorisation result (code, state, error) to the app. Nothing is stored or sent elsewhere.
+  var target = "para://enablebanking/callback" + window.location.search;
+  document.getElementById("open").href = target;
+  window.location.replace(target);
+</script>
+</body></html>
